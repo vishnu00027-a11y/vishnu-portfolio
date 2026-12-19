@@ -372,13 +372,13 @@ export default function Home({ markup }) {
               <path d="M270 130 C330 70 360 160 410 190 C455 218 420 262 475 238 C540 200 560 145 620 172 C675 198 650 255 715 228 C790 190 840 145 910 175 C980 205 1020 155 1100 148" />
             </svg>
             <header className="header">
-              <button type="button" className="mascot" ref={mascotRef} aria-label="Boop Vishnu" style={{ width: 104, height: 104 }} onClick={boop}>
+              <button type="button" className="mascot" ref={mascotRef} aria-label="Boop Vishal" style={{ width: 104, height: 104 }} onClick={boop}>
                 <span className="mascot-body" ref={mascotBodyRef}>
                   <img ref={mascotPhotoRef} className="mascot-photo" src="/mascot/vishnu.webp" alt="" />
                 </span>
               </button>
               <div>
-                <h1 className="name">Vishnu Kumar</h1>
+                <h1 className="name">Vishal Jaiswal</h1>
                 <p className="tagline">
                   Full Stack Developer / <span className="nowrap">Ex Scale AI and Meta</span>
                 </p>
